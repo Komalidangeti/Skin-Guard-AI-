@@ -1,0 +1,36 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Medical image training datasets
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+HAM10000_images/
+
+# Large derived datasets
+hmnist_28_28_RGB.csv
+hmnist_28_28_L.csv
+hmnist_8_8_RGB.csv
+hmnist_8_8_L.csv
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
